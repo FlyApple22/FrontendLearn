@@ -1,10 +1,9 @@
 #!/usr/bin/env sh
 set -e
-if [ -n "$PNPM_PACKAGE_NAME" ]; then
-  # 在工作空间环境中运行 pnpm 命令
-  pnpm exec lint-staged
-else
-  # 在普通环境中运行
-  npx lint-staged
-fi
 
+REPO_ROOT=$(git rev-parse --show-toplevel)
+HOOK_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+cd "$HOOK_DIR/.."
+PATH="$PWD/node_modules/.bin:$REPO_ROOT/node_modules/.bin:$PATH"
+export PATH
+pnpm exec lint-staged --config .lintstagedrc
