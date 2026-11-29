@@ -13,7 +13,8 @@ export default defineConfig(
     '**/coverage/**',
     '**/.husky/**',
     '**/.opencode/**',
-    'React/props/**'
+    'React/props/**',
+    'typescript/**'
   ]),
   {
     files: ['**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}'],
