@@ -13,3 +13,19 @@
 // 6. 分别输出总成绩、平均成绩和筛选结果。
 //
 // 数组必须具有明确的元素类型。
+
+// let student: number[] = [85, 90, 76, 95, 88]
+// student.push(92)
+// console.log(student)
+
+// let count = 0
+// for (const score of student) {
+//   count += score
+// }
+// console.log(count)
+
+// let averageScore = count / student.length
+// console.log(averageScore)
+
+// let goodStudent = student.filter((score) => score >= 90)
+// console.log(goodStudent)

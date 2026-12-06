@@ -13,3 +13,23 @@
 // 4. 创建一个普通用户对象和一个管理员对象。
 // 5. 编写 printUser 函数打印普通用户信息。
 // 6. 编写 printAdmin 函数打印管理员信息及其权限。
+
+interface User {
+  id: number
+  username: string
+  email: string
+}
+
+interface Admin extends User {
+  permissions: string[]
+}
+
+let user: User = { id: 1, username: 'xiaoming', email: '' }
+let admin: Admin = { id: 2, username: 'Allen', email: '', permissions: ['1', '2', '3'] }
+
+function printUser(profile1: User): void {
+  console.log(profile1.username)
+  console.log(profile1.email)
+}
+
+printUser(user)

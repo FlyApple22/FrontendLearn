@@ -13,3 +13,10 @@
 // 6. 将商品数量修改为 3，重新计算并输出总价。
 //
 // 所有变量都不允许手动添加类型注解，必须让 TypeScript 自动推断。
+
+// let product = '机械键盘'
+// let price = 299
+// let count = 2
+// let cheap = true
+
+// let total = price * count

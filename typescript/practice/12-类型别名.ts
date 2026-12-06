@@ -11,3 +11,30 @@
 // 4. 创建两个符合 Student 类型的学生对象。
 // 5. 将两个学生保存到数组中。
 // 6. 遍历数组，打印所有学生的姓名与状态。
+
+type StudentId = number | string
+type StudentStatus = 'active' | 'graduated'
+type Student = {
+  studentId: StudentId
+  studentName: string
+  studentAge: number
+  studentStatus: StudentStatus
+  email?: string
+}
+
+let student1: Student = {
+  studentId: 1,
+  studentName: 'allan',
+  studentAge: 18,
+  studentStatus: 'active'
+}
+
+let student2: Student = {
+  studentId: '二',
+  studentName: 'xiaoming',
+  studentAge: 18,
+  studentStatus: 'graduated'
+}
+
+let studentProfile: Student[] = [student1, student2]
+console.log(studentProfile)

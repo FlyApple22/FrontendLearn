@@ -11,3 +11,19 @@
 //
 // 最后调用这三个函数，输出一笔订单的信息。
 // 必须为参数和返回值添加类型。
+
+function calculateTotal(price: number, count: number): number {
+  return price * count
+}
+console.log(calculateTotal(1, 1))
+
+function greetCustomer(userName?: string): string {
+  return userName ? '你好👋顾客' + userName : '你好👋顾客'
+}
+console.log(greetCustomer('zhao'))
+
+function printOrder(productName: string, allPrice: number): void {
+  console.log(productName, allPrice)
+}
+
+printOrder('电脑', 10000)

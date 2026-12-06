@@ -14,3 +14,9 @@
 // 7. 用户唯一标识：使用 symbol 类型。
 //
 // 要求所有变量都有明确的类型注解，并输出这些变量。
+
+// let userName: string = ''
+// let userAge: number = 1
+// let isLogin: boolean = true
+// let userProfile: null = null
+// let userPhone: undefined = undefined
