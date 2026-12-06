@@ -16,3 +16,17 @@
 // 4. medium 返回 120。
 // 5. large 返回 160。
 // 6. 分别测试三种尺寸。
+
+type button = 'small' | 'medium' | 'large'
+
+function getButtonWidth(size: button): number {
+  if (size === 'small') {
+    return 80
+  }
+  if (size === 'medium') {
+    return 120
+  }
+  return 160
+}
+
+console.log(getButtonWidth('large'))

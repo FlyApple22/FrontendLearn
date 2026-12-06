@@ -18,3 +18,14 @@
 // 4. 修改学生年龄为 21。
 // 5. 为学生添加邮箱。
 // 6. 输出完整的学生信息。
+
+let student: { id: number; name: string; age: number; email?: string; isGraduated: boolean } = {
+  id: 1001,
+  name: '张三',
+  age: 20,
+  isGraduated: false
+}
+
+student.age = 21
+student.email = ''
+console.log(student)
